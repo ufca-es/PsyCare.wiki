@@ -9,5 +9,5 @@ Para isso, o chat irá relatar acerca dos sintomas, tratamentos iniciais, ajuda 
 O chatBot irá se basear em três "personalidades" distintas, que pode mudar a forma que o sistema responderá às respostas do usuário:
 * **Formal:** Utilizando uma linguagem culta e objetiva, destacando todos as informações e pontos de atenção;
 * **Amigável:** Linguagem mais acolhedora;
-* **Direto:** Linguagem com respostas mais curtas e diretas, focando nas informações principais
+* **Direto:** Linguagem com respostas mais curtas e diretas, focando nas informações principais.
 
